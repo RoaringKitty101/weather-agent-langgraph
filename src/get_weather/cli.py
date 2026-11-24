@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import sys
 
-from .agent import create_weather_agent
+from .weather_agent import create_weather_agent
 
 
 def main() -> None:
